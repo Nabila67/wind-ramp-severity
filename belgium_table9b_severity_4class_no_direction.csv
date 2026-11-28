@@ -1,0 +1,29 @@
+model,class,precision,recall,f1,support
+Transformer (5-seed ensemble),low,0.9,0.668,0.767,23973.0
+Transformer (5-seed ensemble),moderate,0.337,0.424,0.376,7417.0
+Transformer (5-seed ensemble),high,0.164,0.345,0.222,2235.0
+Transformer (5-seed ensemble),severe,0.215,0.513,0.303,1284.0
+Transformer (5-seed ensemble),accuracy,,,0.59,34909.0
+Transformer (5-seed ensemble),macro avg,0.404,0.488,0.417,34909.0
+Transformer (5-seed ensemble),weighted avg,0.708,0.59,0.632,34909.0
+LightGBM,low,0.909,0.631,0.745,23973.0
+LightGBM,moderate,0.325,0.454,0.379,7417.0
+LightGBM,high,0.16,0.342,0.218,2235.0
+LightGBM,severe,0.202,0.493,0.287,1284.0
+LightGBM,accuracy,,,0.57,34909.0
+LightGBM,macro avg,0.399,0.48,0.407,34909.0
+LightGBM,weighted avg,0.711,0.57,0.617,34909.0
+Persistence,low,0.811,0.811,0.811,23973.0
+Persistence,moderate,0.365,0.365,0.365,7417.0
+Persistence,high,0.2,0.2,0.2,2235.0
+Persistence,severe,0.277,0.277,0.277,1284.0
+Persistence,accuracy,,,0.658,34909.0
+Persistence,macro avg,0.413,0.413,0.413,34909.0
+Persistence,weighted avg,0.658,0.658,0.658,34909.0
+Majority,low,0.687,1.0,0.814,23973.0
+Majority,moderate,0.0,0.0,0.0,7417.0
+Majority,high,0.0,0.0,0.0,2235.0
+Majority,severe,0.0,0.0,0.0,1284.0
+Majority,accuracy,,,0.687,34909.0
+Majority,macro avg,0.172,0.25,0.204,34909.0
+Majority,weighted avg,0.472,0.687,0.559,34909.0

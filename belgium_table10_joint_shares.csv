@@ -1,0 +1,9 @@
+class,actual_%,predicted_%,difference
+up_low,33.7,22.7,-11.0
+up_moderate,10.2,12.5,2.3
+up_high,3.2,6.4,3.2
+up_severe,1.9,4.3,2.4
+down_low,35.0,24.2,-10.8
+down_moderate,11.0,16.3,5.3
+down_high,3.2,8.7,5.5
+down_severe,1.8,4.8,3.0

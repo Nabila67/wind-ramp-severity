@@ -1,0 +1,5 @@
+class,actual_%,predicted_%,difference
+low,68.7,51.0,-17.7
+moderate,21.2,26.8,5.5
+high,6.4,13.5,7.1
+severe,3.7,8.8,5.1

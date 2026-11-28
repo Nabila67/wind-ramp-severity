@@ -1,0 +1,12 @@
+item,value
+window length,"8 steps (2 h), rows t-8..t-1"
+input features per step,"power/capacity, hour/23, (month-1)/11, weekday/6, past ramp in sigma units (clipped ±10)"
+classes,8 (4 severities x 2 directions); flat steps (<0.05%) excluded
+encoder,"2 layers, 4 heads, d_model 64, dropout 0.1, mean pooling, sinusoidal positional encoding"
+parameters,567496
+loss,"class-weighted cross-entropy, w_i = N/(C n_i)"
+optimiser,"Adam, lr 0.001, cosine annealing with warm restarts (T0=5), gradient clipping 1.0"
+batch size / epochs / patience,256 / 30 / 8 (early stopping on validation macro-F1)
+split,"train 2015–2022, validation 2023, test 2024"
+seeds,"[1, 42, 123, 7, 2024]"
+CPU latency per window (ms),0.98

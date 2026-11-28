@@ -1,0 +1,4 @@
+method,pr_auc,precision_at_recall70,false_alarms_per_day_at_recall70
+Transformer_ens,0.2451,0.1747,11.6066
+LightGBM,0.2276,0.1686,12.1093
+Persistence,,0.2773,2.5355

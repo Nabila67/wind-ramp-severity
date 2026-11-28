@@ -1,0 +1,6 @@
+feature,F1_drop_mean,F1_drop_sd
+power / capacity,0.0247,0.0026
+hour,-0.0012,0.0004
+month,-0.001,0.0004
+weekday,0.0002,0.0001
+past ramp (σ units),0.1397,0.0017

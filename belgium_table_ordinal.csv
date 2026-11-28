@@ -1,0 +1,5 @@
+model,MAE_levels,QWK,severe_predicted_low,severe_predicted_low_or_moderate
+Transformer (ens),0.548,0.476,0.024,0.173
+LightGBM,0.575,0.456,0.025,0.185
+Persistence,0.437,0.448,0.231,0.515
+Majority,0.451,0.0,1.0,1.0

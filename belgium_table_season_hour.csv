@@ -1,0 +1,9 @@
+group,level,n,severe_share_pct,F1_transformer,F1_persistence
+season,DJF,8707,3.342,0.414,0.409
+season,JJA,8727,3.289,0.427,0.418
+season,MAM,8810,4.472,0.403,0.411
+season,SON,8665,3.601,0.421,0.414
+hour block,00-05,8762,3.07,0.417,0.418
+hour block,06-11,8744,3.076,0.413,0.412
+hour block,12-17,8643,4.813,0.417,0.409
+hour block,18-23,8760,3.767,0.415,0.412
